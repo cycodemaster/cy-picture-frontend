@@ -1,6 +1,6 @@
 <template>
   <div id="userLoginPage">
-    <h2 class="title">鱼皮云图库 - 用户登录</h2>
+    <h2 class="title">大陈云图库 - 用户登录</h2>
     <div class="desc">企业级智能协同云图库</div>
     <a-form :model="formState" name="basic" autocomplete="off" @finish="handleSubmit">
       <a-form-item name="userAccount" :rules="[{ required: true, message: '请输入账号' }]">
@@ -57,10 +57,6 @@ const handleSubmit = async (values: any) => {
   } else {
     message.error('登录失败，' + res.data.message)
   }
-}
-
-const onFinishFailed = (errorInfo: any) => {
-  console.log('Failed:', errorInfo)
 }
 </script>
 <style scoped>
